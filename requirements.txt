@@ -1,0 +1,53 @@
+# ╔══════════════════════════════════════════════════════════════════════════════╗
+# ║                    🎯 YoriFile Bot Dependencies                              ║
+# ║                     Ultimate File Store Solution                             ║
+# ╚══════════════════════════════════════════════════════════════════════════════╝
+
+# Web Framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Telegram Bot
+python-telegram-bot==20.7
+
+# Database
+PyMongo==4.6.1
+
+# Security
+bcrypt==4.1.2
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Async Support
+asyncio-compat==0.1.1
+
+# Optional: For better performance
+gevent==23.9.1
+greenlet==3.0.1
+
+# Optional: For monitoring
+sentry-sdk[flask]==1.40.0
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# INSTALLATION:
+#   pip install -r requirements.txt
+#
+# DEPLOYMENT:
+#   This bot is designed for Vercel serverless deployment.
+#   MongoDB Atlas is used as the database.
+#
+# ENVIRONMENT VARIABLES REQUIRED:
+#   - BOT_TOKEN: Your Telegram bot token from @BotFather
+#   - MONGODB_URI: MongoDB Atlas connection string
+#   - WEBHOOK_URL: Your Vercel deployment URL
+#   - ADMIN_IDS: Comma-separated admin user IDs
+#
+# SETUP STEPS:
+#   1. pip install -r requirements.txt
+#   2. Create MongoDB Atlas cluster
+#   3. Get bot token from @BotFather
+#   4. Deploy to Vercel
+#   5. Set webhook using the provided script
+#   6. Start uploading files!
+# ═══════════════════════════════════════════════════════════════════════════════
